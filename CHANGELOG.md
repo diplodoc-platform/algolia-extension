@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.5](https://github.com/diplodoc-platform/algolia-extension/compare/v0.7.4...v0.7.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* **ci:** verify prepared dependency pull requests safely ([2202811](https://github.com/diplodoc-platform/algolia-extension/commit/220281122ac48b13bccf90398dc1d89f92c9be7d))
+* **deps:** Update @diplodoc/search-extension@3.2.1 ([#91](https://github.com/diplodoc-platform/algolia-extension/issues/91)) ([68bba80](https://github.com/diplodoc-platform/algolia-extension/commit/68bba80b07fc3386c59f73bac74c304af1ccbf9e))
+
 ## [0.7.4](https://github.com/diplodoc-platform/algolia-extension/compare/v0.7.3...v0.7.4) (2026-10-29)
 
 
